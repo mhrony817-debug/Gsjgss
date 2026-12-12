@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Cover Page Maker</string>
+    <string name="exit_dialog_title">Exit Cover Page Maker?</string>
+    <string name="exit_dialog_message">Are you sure you want to close the app?</string>
+    <string name="exit_dialog_stay">Stay</string>
+    <string name="exit_dialog_exit">Exit</string>
+    <string name="share_pdf_chooser_title">Share Cover Page PDF</string>
+    <string name="share_pdf_error">Could not share PDF. Please try again.</string>
+</resources>

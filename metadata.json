@@ -1,0 +1,6 @@
+{
+  "name": "Cover Page Maker",
+  "description": "Create, customize, print, and share A4 assignment and report cover pages offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
